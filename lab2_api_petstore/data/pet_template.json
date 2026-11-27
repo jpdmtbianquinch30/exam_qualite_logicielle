@@ -1,0 +1,8 @@
+{
+  "id": 0,
+  "category": {"id": 1, "name": "dogs"},
+  "name": "template-name",
+  "photoUrls": ["https://example.com/photo-1.jpg"],
+  "tags": [{"id": 1, "name": "robot-framework-exam"}],
+  "status": "available"
+}

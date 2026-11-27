@@ -1,0 +1,11 @@
+{
+  "new_customer": {
+    "email": "jean.test@example.com",
+    "first_name": "Jean",
+    "last_name": "Test",
+    "city": "Dakar",
+    "state_index": 1,
+    "gender": "male",
+    "promotion": true
+  }
+}
